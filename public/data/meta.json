@@ -1,8 +1,8 @@
 {
   "season": "2026/27",
-  "dataDate": "2026-12-06",
-  "gameweek": 13,
-  "exportedAt": "2026-12-06T14:58:34+00:00",
+  "dataDate": "2026-12-07",
+  "gameweek": 14,
+  "exportedAt": "2026-12-07T12:37:17+00:00",
   "source": {
     "name": "pl-value-predictor",
     "url": "https://github.com/mlodyheros/pl-value-predictor"
@@ -12,10 +12,10 @@
     "kind": "Linear regression on log(1 + value), weighted by √value",
     "features": 28,
     "scoring": "out-of-fold (5-fold), averaged over 20 random splits",
-    "cvR2Log": 0.865,
-    "cvMaeEur": 5970000,
+    "cvR2Log": 0.859,
+    "cvMaeEur": 5980000,
     "cvRmseEur": 8830000,
-    "cvTopDecileMaeEur": 12920000,
+    "cvTopDecileMaeEur": 12860000,
     "cvTopDecileRatio": 0.891,
     "rangeLevel": 0.8,
     "tiers": {
@@ -24,13 +24,13 @@
         "label": "backed by Premier League history",
         "players": 429,
         "rangeLow": 0.56,
-        "rangeHigh": 1.5
+        "rangeHigh": 1.51
       },
       "1": {
         "key": "non_pl_history",
         "label": "backed by other leagues only",
         "players": 60,
-        "rangeLow": 0.6,
+        "rangeLow": 0.61,
         "rangeHigh": 1.46
       },
       "2": {
@@ -38,17 +38,17 @@
         "label": "no recent playing record in any covered league",
         "players": 57,
         "rangeLow": 0.36,
-        "rangeHigh": 2.0
+        "rangeHigh": 1.98
       }
     },
     "diagnostics": {
-      "typicalMiss": 0.251,
-      "inRange": 436,
-      "ratioUnder5m": 1.64,
-      "ratioOver20m": 0.98,
-      "typicalMissNoRecord": 0.465,
-      "typicalMissWithRecord": 0.237,
-      "totalModelEur": 14100730000,
+      "typicalMiss": 0.249,
+      "inRange": 438,
+      "ratioUnder5m": 1.65,
+      "ratioOver20m": 0.97,
+      "typicalMissNoRecord": 0.448,
+      "typicalMissWithRecord": 0.242,
+      "totalModelEur": 14101250000,
       "totalTmEur": 14111375000
     }
   },
