@@ -1,8 +1,8 @@
 {
   "season": "2026/27",
-  "dataDate": "2026-12-07",
+  "dataDate": "2026-12-08",
   "gameweek": 14,
-  "exportedAt": "2026-12-07T12:37:17+00:00",
+  "exportedAt": "2026-12-08T12:30:09+00:00",
   "source": {
     "name": "pl-value-predictor",
     "url": "https://github.com/mlodyheros/pl-value-predictor"
@@ -12,11 +12,11 @@
     "kind": "Linear regression on log(1 + value), weighted by √value",
     "features": 28,
     "scoring": "out-of-fold (5-fold), averaged over 20 random splits",
-    "cvR2Log": 0.859,
-    "cvMaeEur": 5980000,
-    "cvRmseEur": 8830000,
-    "cvTopDecileMaeEur": 12860000,
-    "cvTopDecileRatio": 0.891,
+    "cvR2Log": 0.858,
+    "cvMaeEur": 6030000,
+    "cvRmseEur": 9010000,
+    "cvTopDecileMaeEur": 13390000,
+    "cvTopDecileRatio": 0.886,
     "rangeLevel": 0.8,
     "tiers": {
       "0": {
@@ -42,13 +42,13 @@
       }
     },
     "diagnostics": {
-      "typicalMiss": 0.249,
-      "inRange": 438,
+      "typicalMiss": 0.252,
+      "inRange": 439,
       "ratioUnder5m": 1.65,
       "ratioOver20m": 0.97,
-      "typicalMissNoRecord": 0.448,
+      "typicalMissNoRecord": 0.454,
       "typicalMissWithRecord": 0.242,
-      "totalModelEur": 14101250000,
+      "totalModelEur": 14099960000,
       "totalTmEur": 14111375000
     }
   },
