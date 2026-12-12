@@ -1,8 +1,8 @@
 {
   "season": "2026/27",
-  "dataDate": "2026-12-11",
+  "dataDate": "2026-12-12",
   "gameweek": 14,
-  "exportedAt": "2026-12-11T12:49:01+00:00",
+  "exportedAt": "2026-12-12T12:41:17+00:00",
   "source": {
     "name": "pl-value-predictor",
     "url": "https://github.com/mlodyheros/pl-value-predictor"
@@ -48,7 +48,7 @@
       "ratioOver20m": 0.97,
       "typicalMissNoRecord": 0.449,
       "typicalMissWithRecord": 0.238,
-      "totalModelEur": 14112510000,
+      "totalModelEur": 14112460000,
       "totalTmEur": 14111375000
     }
   },
