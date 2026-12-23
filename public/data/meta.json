@@ -1,8 +1,8 @@
 {
   "season": "2026/27",
-  "dataDate": "2026-12-21",
-  "gameweek": 15,
-  "exportedAt": "2026-12-21T14:08:57+00:00",
+  "dataDate": "2026-12-23",
+  "gameweek": 16,
+  "exportedAt": "2026-12-23T12:30:08+00:00",
   "source": {
     "name": "pl-value-predictor",
     "url": "https://github.com/mlodyheros/pl-value-predictor"
@@ -12,44 +12,44 @@
     "kind": "Linear regression on log(1 + value), weighted by √value",
     "features": 28,
     "scoring": "out-of-fold (5-fold), averaged over 20 random splits",
-    "cvR2Log": 0.869,
-    "cvMaeEur": 6120000,
-    "cvRmseEur": 9380000,
-    "cvTopDecileMaeEur": 12720000,
-    "cvTopDecileRatio": 0.899,
+    "cvR2Log": 0.889,
+    "cvMaeEur": 6040000,
+    "cvRmseEur": 9270000,
+    "cvTopDecileMaeEur": 12710000,
+    "cvTopDecileRatio": 0.903,
     "rangeLevel": 0.8,
     "tiers": {
       "0": {
         "key": "pl_history",
         "label": "backed by Premier League history",
         "players": 429,
-        "rangeLow": 0.54,
-        "rangeHigh": 1.55
+        "rangeLow": 0.56,
+        "rangeHigh": 1.53
       },
       "1": {
         "key": "non_pl_history",
         "label": "backed by other leagues only",
         "players": 60,
-        "rangeLow": 0.63,
-        "rangeHigh": 1.5
+        "rangeLow": 0.62,
+        "rangeHigh": 1.46
       },
       "2": {
         "key": "no_history",
         "label": "no recent playing record in any covered league",
         "players": 59,
-        "rangeLow": 0.34,
-        "rangeHigh": 2.16
+        "rangeLow": 0.37,
+        "rangeHigh": 2.39
       }
     },
     "diagnostics": {
-      "typicalMiss": 0.271,
-      "inRange": 443,
-      "ratioUnder5m": 1.58,
+      "typicalMiss": 0.275,
+      "inRange": 444,
+      "ratioUnder5m": 1.54,
       "ratioOver20m": 0.97,
-      "typicalMissNoRecord": 0.428,
-      "typicalMissWithRecord": 0.266,
-      "totalModelEur": 14128890000,
-      "totalTmEur": 14083100000
+      "typicalMissNoRecord": 0.433,
+      "typicalMissWithRecord": 0.27,
+      "totalModelEur": 14155100000,
+      "totalTmEur": 14159300000
     }
   },
   "clubs": {
