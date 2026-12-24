@@ -1,8 +1,8 @@
 {
   "season": "2026/27",
-  "dataDate": "2026-12-23",
+  "dataDate": "2026-12-24",
   "gameweek": 16,
-  "exportedAt": "2026-12-23T12:30:08+00:00",
+  "exportedAt": "2026-12-24T12:39:12+00:00",
   "source": {
     "name": "pl-value-predictor",
     "url": "https://github.com/mlodyheros/pl-value-predictor"
@@ -15,7 +15,7 @@
     "cvR2Log": 0.889,
     "cvMaeEur": 6040000,
     "cvRmseEur": 9270000,
-    "cvTopDecileMaeEur": 12710000,
+    "cvTopDecileMaeEur": 12660000,
     "cvTopDecileRatio": 0.903,
     "rangeLevel": 0.8,
     "tiers": {
@@ -31,7 +31,7 @@
         "label": "backed by other leagues only",
         "players": 60,
         "rangeLow": 0.62,
-        "rangeHigh": 1.46
+        "rangeHigh": 1.45
       },
       "2": {
         "key": "no_history",
@@ -43,12 +43,12 @@
     },
     "diagnostics": {
       "typicalMiss": 0.275,
-      "inRange": 444,
+      "inRange": 442,
       "ratioUnder5m": 1.54,
       "ratioOver20m": 0.97,
-      "typicalMissNoRecord": 0.433,
-      "typicalMissWithRecord": 0.27,
-      "totalModelEur": 14155100000,
+      "typicalMissNoRecord": 0.44,
+      "typicalMissWithRecord": 0.271,
+      "totalModelEur": 14155970000,
       "totalTmEur": 14159300000
     }
   },
